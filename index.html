@@ -34,9 +34,17 @@
       .icons { justify-content:center; }
     }
     hr { border:0; border-top:1px solid var(--rule); margin:32px 0; }
-    .bio ul { padding-left:20px; }
-    .bio li { margin-bottom:6px; }
+    .bio p { margin:0 0 12px; }
     .cv { font-weight:700; }
+    .section-title { font-size:22px; font-weight:400; margin:0 0 16px; }
+    .entry { margin-bottom:20px; }
+    .entry-head { display:flex; justify-content:space-between; align-items:baseline; gap:16px; flex-wrap:wrap; }
+    .entry-org { font-weight:700; }
+    .entry-date { color:var(--muted); font-size:15px; white-space:nowrap; }
+    .entry-role { font-style:italic; }
+    .entry ul { margin:6px 0 0; padding-left:20px; }
+    .entry li { margin-bottom:4px; }
+    .entry .note { color:var(--muted); font-size:15px; margin-top:2px; }
     h2 { font-size:26px; font-weight:400; margin:0 0 8px; }
     h3 { font-size:19px; color:var(--muted); font-weight:700; margin:32px 0 8px; }
     .paper { margin-bottom:22px; }
@@ -76,16 +84,70 @@
 <hr>
 
 <section class="bio">
-  <p>I post-train <b>Apple Foundation Models</b> at large scale, using SFT, on-policy distillation, and reinforcement learning to improve instruction following, code, and audio. Highlights:</p>
-  <ul>
-    <li><b>Apple</b> (2022–present): Design post-training tasks and reward functions for production models and lead data selection and scaling for post-training. Led all RL post-training for <a href="https://openreview.net/forum?id=zOQ0HAXFKi">FastVLM2</a>, an efficient on-device vision-language model. Earlier, worked on 2D/3D generative models for Vision Pro and visual search for video retrieval.</li>
-    <li>Research on LLM pre-/post-training and continual learning, including <a href="https://aclanthology.org/2025.acl-long.1551/">TiC-LM</a> (ACL 2025 oral) with Samy Bengio's MLR team.</li>
-    <li>Internships at <b>Apple</b> (synthetic data for speech recognition, <a href="https://ieeexplore.ieee.org/abstract/document/9746217">shipped in iOS 17</a>) and <b>Tesla Autopilot</b> (radar-based scene understanding).</li>
-    <li><b>Ph.D. in Statistics</b>, Texas A&amp;M University, advised by <a href="https://mingyuanzhou.github.io/">Mingyuan Zhou</a> (UT Austin). Thesis: <i>Deep Generative Models: Pitfalls and Fixes</i>.</li>
-    <li>M.S. Applied Mathematics and B.S. in Electrical Engineering &amp; Mathematics, Sharif University of Technology.</li>
-    <li><b>Gold medal, Iranian National Mathematical Olympiad</b> (2007), one of 12 awarded nationwide.</li>
-  </ul>
+  <p>I am a Research Scientist on Apple's MIND team, where I post-train <b>Apple Foundation Models</b> at large scale. My work uses SFT, on-policy distillation, and reinforcement learning to improve instruction following, code, and audio. I also do research on LLM post-training, pre-training, and continual learning.</p>
   <p class="cv"><a href="cv.pdf">Curriculum Vitae</a></p>
+</section>
+
+<hr>
+
+<section>
+  <h2 class="section-title">Experience</h2>
+
+  <div class="entry">
+    <div class="entry-head"><span class="entry-org">Apple, MIND Team</span><span class="entry-date">Oct 2022 – Present</span></div>
+    <div class="entry-role">Research Scientist</div>
+    <ul>
+      <li><b>Foundation model post-training</b> (Dec 2024 – present): post-train Apple Foundation Models across multiple sizes with SFT, on-policy distillation, and RL; design new post-training tasks and reward functions; lead data selection and scaling.</li>
+      <li>Led all RL post-training for <a href="https://openreview.net/forum?id=zOQ0HAXFKi">FastVLM2</a>, an efficient on-device vision-language model.</li>
+      <li>Research with Samy Bengio's MLR team, including <a href="https://aclanthology.org/2025.acl-long.1551/">TiC-LM</a> (ACL 2025 oral).</li>
+      <li><b>Generative models for Vision Pro</b> (Oct 2022 – Dec 2024): 2D/3D generative models for spatial computing and visual search for video retrieval.</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="entry-head"><span class="entry-org">Apple, MIND Team</span><span class="entry-date">May – Aug 2021</span></div>
+    <div class="entry-role">Machine Learning Research Intern</div>
+    <ul>
+      <li>Used imperfect synthetic data to improve speech recognition; <a href="https://ieeexplore.ieee.org/abstract/document/9746217">published at ICASSP 2022</a> and shipped in iOS 17.</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="entry-head"><span class="entry-org">Tesla, Autopilot Team</span><span class="entry-date">Dec 2020 – May 2021</span></div>
+    <div class="entry-role">Machine Learning Engineer Intern</div>
+    <ul>
+      <li>Improved Autopilot's scene understanding using radar data.</li>
+    </ul>
+  </div>
+</section>
+
+<hr>
+
+<section>
+  <h2 class="section-title">Education</h2>
+
+  <div class="entry">
+    <div class="entry-head"><span class="entry-org">Texas A&amp;M University</span><span class="entry-date">2016 – 2022</span></div>
+    <div class="entry-role">Ph.D. in Statistics</div>
+    <div class="note">Advisor: <a href="https://mingyuanzhou.github.io/">Mingyuan Zhou</a> (UT Austin) · Thesis: <i>Deep Generative Models: Pitfalls and Fixes</i></div>
+  </div>
+
+  <div class="entry">
+    <div class="entry-head"><span class="entry-org">Sharif University of Technology</span><span class="entry-date">2013 – 2015</span></div>
+    <div class="entry-role">M.S. in Applied Mathematics</div>
+    <div class="note">Advisor: Kasra Alishahi</div>
+  </div>
+
+  <div class="entry">
+    <div class="entry-head"><span class="entry-org">Sharif University of Technology</span><span class="entry-date">2008 – 2013</span></div>
+    <div class="entry-role">B.S. in Electrical Engineering and Mathematics (double major)</div>
+  </div>
+
+  <h2 class="section-title" style="margin-top:28px">Honors</h2>
+  <div class="entry">
+    <div class="entry-head"><span class="entry-org">Gold Medal, Iranian National Mathematical Olympiad</span><span class="entry-date">2007</span></div>
+    <div class="note">One of 12 gold medals awarded nationwide.</div>
+  </div>
 </section>
 
 <hr>
