@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mohammadreza Armandpour</title>
+  <meta name="description" content="Mohammadreza (Reza) Armandpour — Research Scientist at Apple working on foundation model post-training.">
+  <link rel="icon" href="img/photo.jpg">
+  <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <style>
+    :root { --text:#222; --muted:#666; --link:#1a5fb4; --rule:#e5e5e5; --bg:#fff; }
+    @media (prefers-color-scheme: dark) {
+      :root { --text:#e6e6e6; --muted:#9a9a9a; --link:#78aeff; --rule:#333; --bg:#151515; }
+    }
+    * { box-sizing: border-box; }
+    body { margin:0; background:var(--bg); color:var(--text);
+           font-family:'Lato', -apple-system, 'Helvetica Neue', Arial, sans-serif;
+           font-size:17px; line-height:1.6; }
+    .wrap { max-width:760px; margin:0 auto; padding:24px 16px 64px; }
+    a { color:var(--link); text-decoration:none; }
+    a:hover { text-decoration:underline; }
+    nav { display:flex; justify-content:space-between; align-items:center;
+          padding-bottom:12px; border-bottom:1px solid var(--rule); font-size:15px; }
+    nav .site { color:var(--text); font-weight:700; }
+    nav ul { list-style:none; margin:0; padding:0; display:flex; gap:20px; }
+    header { text-align:center; padding:40px 0 24px; }
+    header img { width:180px; height:180px; border-radius:50%; object-fit:cover; }
+    h1 { font-size:34px; font-weight:400; margin:16px 0 4px; }
+    .role { color:var(--muted); margin:0; }
+    .icons { margin-top:14px; display:flex; justify-content:center; flex-wrap:wrap; gap:18px; font-size:15px; }
+    hr { border:0; border-top:1px solid var(--rule); margin:32px 0; }
+    .bio ul { padding-left:20px; }
+    .bio li { margin-bottom:6px; }
+    .cv { font-weight:700; }
+    h2 { font-size:26px; font-weight:400; margin:0 0 8px; }
+    h3 { font-size:19px; color:var(--muted); font-weight:700; margin:32px 0 8px; }
+    .paper { margin-bottom:22px; }
+    .paper .title { font-weight:700; }
+    .paper .tagline { font-style:italic; color:var(--muted); }
+    .paper .venue { font-style:italic; }
+    .paper .links a { margin-right:10px; }
+    .paper .links a::before { content:"["; } .paper .links a::after { content:"]"; }
+    footer { color:var(--muted); font-size:14px; text-align:center; }
+  </style>
+</head>
+<body>
+<div class="wrap">
+
+<nav>
+  <a class="site" href="./">Reza Armandpour</a>
+  <ul>
+    <li><a href="#publications">Publications</a></li>
+    <li><a href="cv.pdf">CV</a></li>
+  </ul>
+</nav>
+
+<header>
+  <img src="img/photo.jpg" alt="Photo of Mohammadreza Armandpour">
+  <h1>Mohammadreza Armandpour</h1>
+  <p class="role">Research Scientist at Apple (MIND Team)</p>
+  <p class="role"><a href="mailto:armandpur2008@gmail.com">armandpur2008@gmail.com</a></p>
+  <div class="icons">
+    <a href="https://scholar.google.com/citations?user=QijqTxwAAAAJ&amp;hl=en">Google Scholar</a>
+    <a href="https://github.com/rezaarmand">GitHub</a>
+    <a href="https://www.linkedin.com/in/mohammadreza-armandpour-903a67121/">LinkedIn</a>
+  </div>
+</header>
+
+<hr>
+
+<section class="bio">
+  <p>I post-train <b>Apple Foundation Models</b> at large scale, using SFT, on-policy distillation, and reinforcement learning to improve instruction following, code, and audio. Highlights:</p>
+  <ul>
+    <li><b>Apple</b> (2022–present): Design post-training tasks and reward functions for production models and lead data selection and scaling for post-training. Led all RL post-training for <a href="https://openreview.net/forum?id=zOQ0HAXFKi">FastVLM2</a>, an efficient on-device vision-language model. Earlier, worked on 2D/3D generative models for Vision Pro and visual search for video retrieval.</li>
+    <li>Research on LLM pre-/post-training and continual learning, including <a href="https://aclanthology.org/2025.acl-long.1551/">TiC-LM</a> (ACL 2025 oral) with Samy Bengio's MLR team.</li>
+    <li>Internships at <b>Apple</b> (synthetic data for speech recognition, <a href="https://ieeexplore.ieee.org/abstract/document/9746217">shipped in iOS 17</a>) and <b>Tesla Autopilot</b> (radar-based scene understanding).</li>
+    <li><b>Ph.D. in Statistics</b>, Texas A&amp;M University, advised by <a href="https://mingyuanzhou.github.io/">Mingyuan Zhou</a> (UT Austin). Thesis: <i>Deep Generative Models: Pitfalls and Fixes</i>.</li>
+    <li>M.S. Applied Mathematics and B.S. in Electrical Engineering &amp; Mathematics, Sharif University of Technology.</li>
+    <li>Gold medal, Iranian National Mathematical Olympiad; IMO team member.</li>
+  </ul>
+  <p class="cv"><a href="cv.pdf">Curriculum Vitae</a></p>
+</section>
+
+<hr>
+
+<section id="publications">
+  <h2>Publications</h2>
+  <p>The full list is on <a href="https://scholar.google.com/citations?user=QijqTxwAAAAJ&amp;hl=en">Google Scholar</a>. (* = co-first author)</p>
+
+  <h3>2027</h3>
+  <div class="paper">
+    <div class="title">FastVLM2: Efficient On-Device Dense Grounding for Generalist VLMs</div>
+    <div class="tagline">Led all reinforcement learning post-training for the model.</div>
+    <div>Co-first author*</div>
+    <div class="venue">International Conference on Learning Representations (ICLR), 2027</div>
+    <div class="links"><a href="https://openreview.net/forum?id=zOQ0HAXFKi">Paper</a></div>
+  </div>
+  <div class="paper">
+    <div class="title">Where Should LLM Agents Adapt at Test Time? In Context, in Weights, or Both</div>
+    <div>Second author; intern's advisor</div>
+    <div class="venue">International Conference on Learning Representations (ICLR), 2027</div>
+    <div class="links"><a href="https://openreview.net/forum?id=zqc9KEjVtT">Paper</a></div>
+  </div>
+  <div class="paper">
+    <div class="title">Unmasking On-Policy Distillation: Where It Helps, Where It Hurts, and Why</div>
+    <div>First author</div>
+    <div class="venue">Under review at ICLR 2027</div>
+    <div class="links"><a href="https://openreview.net/forum?id=Wgw6RwT7t3">Paper</a></div>
+  </div>
+  <div class="paper">
+    <div class="title">Compute-Optimal Agentic RAG</div>
+    <div class="venue">Under review at ICLR 2027</div>
+    <div class="links"><a href="https://openreview.net/forum?id=en9hEsMNud">Paper</a></div>
+  </div>
+  <div class="paper">
+    <div class="title">From Theory to Daily Tasks: Where LLMs Succeed and Stumble in Everyday Reasoning</div>
+    <div class="tagline">A benchmark revealing systematic failure patterns of LLMs in practical decision-making.</div>
+    <div>First author</div>
+  </div>
+
+  <h3>2025</h3>
+  <div class="paper">
+    <div class="title">TiC-LM: A Web-Scale Benchmark for Time-Continual LLM Pretraining</div>
+    <div class="tagline">Web-scale temporal evaluation spanning Wikipedia, software documentation, and StackExchange with monthly checkpoints.</div>
+    <div>Co-first author*, with Samy Bengio</div>
+    <div class="venue">Association for Computational Linguistics (ACL), 2025 <b>(Oral)</b></div>
+    <div class="links"><a href="https://aclanthology.org/2025.acl-long.1551/">Paper</a><a href="https://github.com/apple/ml-tic-lm">Code</a></div>
+  </div>
+
+  <h3>2023</h3>
+  <div class="paper">
+    <div class="title">Re-imagine the Negative Prompt Algorithm: Transform 2D Diffusion into 3D</div>
+    <div class="tagline">Text-to-3D method, integrated into ComfyUI.</div>
+    <div>First author</div>
+    <div class="venue">arXiv preprint, 2023</div>
+    <div class="links"><a href="https://perp-neg.github.io/">Website</a><a href="https://github.com/Perp-Neg/Perp-Neg-stablediffusion">Code</a></div>
+  </div>
+
+  <h3>2022</h3>
+  <div class="paper">
+    <div class="title">Synt++: Utilizing Imperfect Synthetic Data to Improve Speech Recognition</div>
+    <div class="tagline">Shipped in iOS 17.</div>
+    <div class="venue">IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), 2022</div>
+    <div class="links"><a href="https://ieeexplore.ieee.org/abstract/document/9746217">Paper</a></div>
+  </div>
+
+  <h3>2021</h3>
+  <div class="paper">
+    <div class="title">Convex Polytope Trees and Its Application to VAE</div>
+    <div>First author</div>
+    <div class="venue">Neural Information Processing Systems (NeurIPS), 2021</div>
+    <div class="links"><a href="https://proceedings.neurips.cc/paper/2021/hash/285a25c17f351708754cdb6d56f3962e-Abstract.html">Paper</a><a href="https://github.com/rezaarmand/Convex_Polytope_Trees">Code</a></div>
+  </div>
+  <div class="paper">
+    <div class="title">Partition-Guided GANs</div>
+    <div>First author, with Microsoft Research</div>
+    <div class="venue">Computer Vision and Pattern Recognition (CVPR), 2021</div>
+    <div class="links"><a href="https://openaccess.thecvf.com/content/CVPR2021/papers/Armandpour_Partition-Guided_GANs_CVPR_2021_paper.pdf">Paper</a><a href="https://github.com/alisadeghian/PGMGAN">Code</a></div>
+  </div>
+
+  <h3>2019</h3>
+  <div class="paper">
+    <div class="title">DRUM: End-to-End Differentiable Rule Mining on Knowledge Graphs</div>
+    <div>Co-first author*</div>
+    <div class="venue">Neural Information Processing Systems (NeurIPS), 2019</div>
+    <div class="links"><a href="https://proceedings.neurips.cc/paper_files/paper/2019/file/0c72cb7ee1512f800abe27823a792d03-Paper.pdf">Paper</a><a href="https://github.com/alisadeghian/DRUM">Code</a></div>
+  </div>
+</section>
+
+<hr>
+<footer>Reviewer for ICLR, NeurIPS, ICML, CVPR, AISTATS, and JMLR.</footer>
+
+</div>
+</body>
+</html>
